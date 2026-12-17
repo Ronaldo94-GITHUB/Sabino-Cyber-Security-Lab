@@ -1,0 +1,17 @@
+﻿.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.vscode/
+*.log
+*.iso
+*.ova
+*.vdi
+*.vmdk
+*.pcap
+lab/wordlists/*
+evidence/*

@@ -1,0 +1,31 @@
+﻿{
+    "project":  "Sabino Cyber Security Lab",
+    "subtitle":  "Ethical Hacking",
+    "author":  "Ronaldo Augusto Sabino",
+    "version":  "1.0.0",
+    "license":  "MIT",
+    "release_type":  "EDUCATIONAL",
+    "automated_tests":  {
+                            "total":  110,
+                            "passed":  110,
+                            "failures":  0,
+                            "errors":  0,
+                            "skipped":  0
+                        },
+    "browser_checks":  {
+                           "total":  12,
+                           "passed":  12,
+                           "verification":  "MANUAL_OPERATOR",
+                           "scope":  "PREVIOUSLY_VALIDATED_DEMO"
+                       },
+    "documentation_validated":  8,
+    "security_hardening":  "PASS",
+    "evidence_integrity":  "PASS",
+    "synthetic_data_only":  true,
+    "scenarios":  4,
+    "findings":  8,
+    "average_risk":  45,
+    "practical_lab":  "PENDING",
+    "production_security_certification":  false,
+    "github_publication":  "PENDING"
+}

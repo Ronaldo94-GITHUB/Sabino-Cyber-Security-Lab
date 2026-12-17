@@ -1,0 +1,5 @@
+﻿scenario,label_en,label_pt,score,risk,findings
+protected_scenario,Protected Scenario,Cenario protegido,0,LOW,0
+missing_mfa,Missing MFA,Ausencia de MFA,25,MEDIUM,1
+weak_authentication,Weak Authentication,Autenticacao fraca,55,HIGH,2
+critical_scenario,Critical Scenario,Cenario critico,100,CRITICAL,5

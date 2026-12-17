@@ -1,0 +1,47 @@
+{
+  "assessment_type": "EDUCATIONAL_HEURISTIC",
+  "practical_lab": "PENDING",
+  "scenarios": 4,
+  "findings": 8,
+  "average_risk": 45.0,
+  "distribution": {
+    "LOW": 1,
+    "MEDIUM": 1,
+    "HIGH": 1,
+    "CRITICAL": 1
+  },
+  "rows": [
+    {
+      "scenario": "protected_scenario",
+      "label_en": "Protected Scenario",
+      "label_pt": "Cenario protegido",
+      "score": 0,
+      "risk": "LOW",
+      "findings": 0
+    },
+    {
+      "scenario": "missing_mfa",
+      "label_en": "Missing MFA",
+      "label_pt": "Ausencia de MFA",
+      "score": 25,
+      "risk": "MEDIUM",
+      "findings": 1
+    },
+    {
+      "scenario": "weak_authentication",
+      "label_en": "Weak Authentication",
+      "label_pt": "Autenticacao fraca",
+      "score": 55,
+      "risk": "HIGH",
+      "findings": 2
+    },
+    {
+      "scenario": "critical_scenario",
+      "label_en": "Critical Scenario",
+      "label_pt": "Cenario critico",
+      "score": 100,
+      "risk": "CRITICAL",
+      "findings": 5
+    }
+  ]
+}
