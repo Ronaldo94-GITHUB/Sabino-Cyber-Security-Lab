@@ -142,10 +142,7 @@ próprios ou expressamente autorizados.
 
 ## Status da versão
 
-Versão educacional 1.0.0 — candidata local.
-
-A publicação está sujeita
-à revisão final de privacidade.
+Versão educacional **1.0.0 publicada**. Consulte a [release oficial](https://github.com/Ronaldo94-GITHUB/Sabino-Cyber-Security-Lab/releases/tag/v1.0.0). O laboratório prático permanece pendente.
 
 
 ## Demonstração
@@ -164,7 +161,7 @@ Os dados são exclusivamente sintéticos.
 ## Evidências de validação
 
 - [Resumo técnico](evidence/validation-summary.json)
-- [Manifesto SHA256](SHA256SUMS.txt)
+- [Manifesto SHA256 da release v1.0.0](https://github.com/Ronaldo94-GITHUB/Sabino-Cyber-Security-Lab/blob/v1.0.0/SHA256SUMS.txt) — referente ao pacote original, não às alterações posteriores de documentação.
 
 ## Autor
 
@@ -185,3 +182,94 @@ Metasploitable 2 permanece pendente.
 
 Este projeto não declara a conclusão integral
 do desafio prático da DIO.
+
+
+## Resultados da demonstração
+
+| Indicador | Resultado |
+|---|---:|
+| Cenários sintéticos | 4 |
+| Achados de segurança | 8 |
+| Risco médio heurístico | 45/100 |
+
+### Evidência visual dos resultados
+
+O gráfico abaixo representa os dados demonstrativos publicados, não uma captura de um ataque real.
+
+```mermaid
+pie showData
+    title Distribuição dos quatro cenários sintéticos
+    "Baixo" : 1
+    "Médio" : 1
+    "Alto" : 1
+    "Crítico" : 1
+```
+
+### Galeria de evidências
+
+| Evidência | Artefato disponível | Captura de tela |
+|---|---|---|
+| Dashboard interativo | [HTML](demo/security-dashboard.html) | A adicionar |
+| Relatório de segurança | [HTML](demo/security-assessment.html) | A adicionar |
+| Exportação de dados | [CSV](demo/security-dashboard.csv) / [JSON](demo/security-dashboard.json) | A adicionar |
+| Homologação local | [Resumo JSON](evidence/validation-summary.json) | A adicionar |
+| Laboratório Kali/SMB | [Status](docs/security/practical-lab-status.md) | Pendente |
+
+As capturas reais serão adicionadas após revisão de privacidade, sem credenciais, tokens ou informações pessoais. Os HTML podem ser baixados e abertos no navegador; o GitHub não executa a interface interativa diretamente na visualização do código.
+
+## Instalação e reprodução
+
+Requisitos: Python 3 e Git. Não são necessários serviços pagos nem bibliotecas externas para a execução educacional.
+
+```powershell
+git clone https://github.com/Ronaldo94-GITHUB/Sabino-Cyber-Security-Lab.git
+cd Sabino-Cyber-Security-Lab
+python -m src.secure_platform
+python scripts/run_secure_regression.py
+```
+
+## Estrutura do repositório
+
+```text
+src/       # Módulos Python e execução segura
+tests/     # Testes unitários e integrados
+scripts/   # Automação de regressão
+demo/      # Relatórios e dados sintéticos
+evidence/  # Resumo de homologação
+docs/      # Arquitetura, segurança e roadmap
+```
+
+## Controles defensivos demonstrados
+
+| Controle | Implementação educacional |
+|---|---|
+| Armazenamento de senha | PBKDF2-HMAC-SHA256 com salt aleatório |
+| Tentativas inválidas | Bloqueio temporário simulado |
+| Auditoria | Eventos em memória |
+| Avaliação de risco | Pontuação heurística, não CVSS |
+| Integridade | SHA-256 e validação de manifesto |
+| Arquivos | Validação de caminhos e rejeição de links simbólicos |
+| Aceitação | Emissão de evidência somente após validação |
+
+## Roadmap de evolução
+
+| Versão / etapa | Escopo | Status |
+|---|---|---|
+| 1.0.0 | Plataforma educacional, dashboard, hardening e testes | Publicada |
+| 5A | Diagnóstico de infraestrutura | Concluído localmente |
+| 5B–5C | Avaliar Live USB e arquitetura isolada | Planejado |
+| 6–8 | Laboratório autorizado Kali Linux / Metasploitable 2, validação e evidências | Pendente |
+| 9 | Entrega do desafio DIO | Pendente |
+| 1.1 (proposta) | Análise de logs, monitoramento e detecção defensiva | Planejado |
+| 1.2 (proposta) | Simulação de resposta a incidentes e gestão de evidências | Planejado |
+| 2.0 (proposta) | Avaliar API, persistência, dashboard ampliado e integração de controles | Futuro |
+
+A retomada do laboratório depende de recursos suficientes e isolamento validado. As versões futuras são propostas, não funcionalidades entregues.
+
+## Competências demonstradas
+
+Engenharia de software, Python, segurança defensiva, autenticação, avaliação de riscos, testes automatizados, hardening, documentação técnica, integridade de artefatos e gestão de releases.
+
+## Contribuições
+
+Sugestões podem ser registradas em Issues. Alterações devem preservar o uso ético, utilizar dados sintéticos, incluir testes e documentar limitações. Não envie credenciais reais ou dados sensíveis.
